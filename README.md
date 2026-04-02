@@ -1,0 +1,1 @@
+This Streamlit app shows a simple sales dashboard with category filter and sales chart.
